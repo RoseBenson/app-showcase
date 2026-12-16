@@ -13,8 +13,8 @@ Looking for the tools made for schools and young learners? They have their own p
 | **Hindsight** | A private decision journal that shows how well your confidence matches what actually happened. | Managers, founders and anyone who makes big calls | [Open the app](https://rosebenson.github.io/hindsight-journal/) | [Repository](https://github.com/RoseBenson/hindsight-journal) |
 | **Daybook** | Daily safety checks, temperature logs, an incident book and training records, with a printable report. | Small venues: pubs, cafés, gyms, halls and shops | [Open the app](https://rosebenson.github.io/daybook-app/) | [Repository](https://github.com/RoseBenson/daybook-app) |
 | **Blueprint** | A virtual AI solutions architect. It interviews you, then produces a design, diagram, costs, risks and a shareable proposal. | Teams exploring an AI project | [Open the app](https://rosebenson.github.io/blueprint-ai-architect/) | [Repository](https://github.com/RoseBenson/blueprint-ai-architect) |
-| **Guidewatch** | Watches official health guidance pages and explains, in plain English, what changed. | Anyone who needs health content to stay accurate | [Open the dashboard](https://rosebenson.github.io/guidewatch-dashboard/) | [Repository](https://github.com/RoseBenson/guidewatch-dashboard) |
-| **Cadence** | A private, sourced women's health guide with a "could it be something else?" symptom checker. A demonstration. | Showing how health information can be made checkable | [Open the app](https://rosebenson.github.io/cadence-guide/) | [Repository](https://github.com/RoseBenson/cadence-guide) |
+| **Guidewatch** | Watches official health guidance pages and explains, in plain English, what changed. The public page is a demonstration with invented sample data. | Anyone who needs health content to stay accurate | [Open the dashboard](https://rosebenson.github.io/guidewatch-dashboard/) | [Repository](https://github.com/RoseBenson/guidewatch-dashboard) |
+| **Cadence** | A private, sourced women's health guide with cycle tracking, screening by age and cited articles. An information-only demonstration. | Showing how health information can be made checkable | [Open the app](https://rosebenson.github.io/cadence-guide/) | [Repository](https://github.com/RoseBenson/cadence-guide) |
 | **Transformer** | A video editor, photo retoucher and document converter that run entirely on your device. | Quick edits without uploading anything | [Open the app](https://rosebenson.github.io/transformer/) | [Repository](https://github.com/RoseBenson/transformer) |
 | **Booking It** | A cosy library idle game with codes, crates and daily rewards. | A break, and a look at game design | [Play it](https://rosebenson.github.io/bookingit/) | [Repository](https://github.com/RoseBenson/bookingit) |
 
@@ -34,11 +34,11 @@ Looking for the tools made for schools and young learners? They have their own p
 
 **Daybook.** Staff tick off the daily, weekly and periodic checks, log temperatures, keep an incident book and track when certificates and training expire. A printable report shows what was done, what was missed and how problems were handled. The starter check lists are examples, not legal advice.
 
-**Guidewatch.** It watches 167 official health pages (NHS, CDC and others), compares each with the last saved copy and reports what changed: a number that moved, urgent wording added or removed, or just a review date. It runs daily with no servers or database.
+**Guidewatch.** It watches 167 official health pages (NHS, CDC and others), compares each with the last saved copy and reports what changed: a number that moved, urgent wording added or removed, or just a review date. It runs daily with no servers or database. The public dashboard shows invented sample changes, clearly labelled, to show how it works.
 
 ### For health information
 
-**Cadence.** A demonstration of a women's health guide where every claim carries a source and an evidence-strength label, and where the symptom checker looks at conditions that are easily mistaken for period problems. It is information only and has not been reviewed by a clinician.
+**Cadence.** A demonstration of a women's health guide where every claim carries a source and an evidence-strength label. It offers cycle tracking, screening by age for the UK and the US, and cited articles. The full app also has a symptom checker, which is deliberately left out of the public demonstration until clinicians have reviewed it. It is information only and has not been reviewed by a clinician.
 
 ### For making and playing
 
