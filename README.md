@@ -15,7 +15,7 @@ Looking for the tools made for schools and young learners? They have their own p
 | **Blueprint** | A virtual AI solutions architect. It interviews you, then produces a design, diagram, costs, risks and a shareable proposal. | Teams exploring an AI project | [Open the app](https://rosebenson.github.io/blueprint-ai-architect/) | [Repository](https://github.com/RoseBenson/blueprint-ai-architect) |
 | **Guidewatch** | Watches official health guidance pages and explains, in plain English, what changed. The public page is a demonstration with invented sample data. | Anyone who needs health content to stay accurate | [Open the dashboard](https://rosebenson.github.io/guidewatch-dashboard/) | [Repository](https://github.com/RoseBenson/guidewatch-dashboard) |
 | **Cadence** | A private, sourced women's health guide with cycle tracking, screening by age and cited articles. An information-only demonstration. | Showing how health information can be made checkable | [Open the app](https://rosebenson.github.io/cadence-guide/) | [Repository](https://github.com/RoseBenson/cadence-guide) |
-| **Transformer** | A video editor, photo retoucher and document converter that run entirely on your device. | Quick edits without uploading anything | [Open the app](https://rosebenson.github.io/transformer/) | [Repository](https://github.com/RoseBenson/transformer) |
+| **Transformer** | A video editor, photo retoucher and document converter that run entirely on your device. | Quick edits without uploading anything | [Open the app](https://rosebenson.github.io/transformer-app/) | [Repository](https://github.com/RoseBenson/transformer-app) |
 | **Booking It** | A cosy library idle game with codes, crates and daily rewards. | A break, and a look at game design | [Play it](https://rosebenson.github.io/bookingit/) | [Repository](https://github.com/RoseBenson/bookingit) |
 
 ## In a little more detail
@@ -55,6 +55,6 @@ Looking for the tools made for schools and young learners? They have their own p
 
 ## A note on the repositories
 
-Some of the linked repositories hold only the published, ready-to-run site, and the fuller source code is kept private. The repositories for Blueprint, Transformer and Booking It also include their source.
+Some of the linked repositories hold only the published, ready-to-run site, and the fuller source code is kept private. The repositories for Blueprint and Booking It also include their source.
 
 If you would like to talk about any of these apps, adapting one for your organisation, or building something similar, please get in touch through my GitHub profile.
